@@ -1,0 +1,25 @@
+version: 1
+project:
+  title: Introduction to Julia
+  authors:
+    - name: Mike Wood
+  github: executablebooks/jupyter-book
+  bibliography:
+    - references.bib
+  exports:
+    - format: pdf
+      template: plain_latex_book
+      output: exports/book.pdf
+  toc:
+    - file: intro.md
+    - title: Getting Started
+      children:
+        - file: getting_started/installation.md
+    - title: Julia Basics
+      children:
+        - file: basics/getting_familiar.ipynb
+site:
+  options:
+    logo: logo.png
+    folders: true
+  template: book-theme
